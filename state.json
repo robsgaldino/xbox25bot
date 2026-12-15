@@ -15,7 +15,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-15 09:43:44",
+      "last_check": "2026-12-15 09:53:58",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -45,7 +45,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-15 09:43:45",
+      "last_check": "2026-12-15 09:53:59",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -79,8 +79,8 @@
         1797294759.1846747,
         1797294821.6868823
       ],
-      "fail_streak": 1,
-      "last_check": "2026-12-15 09:43:46",
+      "fail_streak": 0,
+      "last_check": "2026-12-15 09:54:00",
       "last_counts": {
         "pre-order": 1,
         "preorder": 12,
@@ -92,15 +92,15 @@
         "sx 25th": 0,
         "25th anniversary": 0
       },
-      "last_status": "erro",
+      "last_status": "ALERTA",
       "baseline_at": "2026-11-23 11:49:10",
       "last_trigger": "\"x25\" saltou de 13x para 33x; \"series x25\" saltou de 3x para 11x; \"x25 limited\" apareceu (6x, antes 0); \"x25 special\" apareceu (1x, antes 0)"
     },
     "newegg_us": {
       "baseline": null,
       "alerts": [],
-      "fail_streak": 30740,
-      "last_check": "2026-12-15 09:44:04",
+      "fail_streak": 30750,
+      "last_check": "2026-12-15 09:54:11",
       "last_status": "erro"
     },
     "target_us": {
@@ -117,7 +117,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-15 09:44:05",
+      "last_check": "2026-12-15 09:54:12",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -148,7 +148,7 @@
         1796097643.034334
       ],
       "fail_streak": 0,
-      "last_check": "2026-12-15 09:44:07",
+      "last_check": "2026-12-15 09:54:14",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -180,7 +180,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-15 09:44:08",
+      "last_check": "2026-12-15 09:54:15",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -198,6 +198,6 @@
       "baseline_at": "2026-11-23 11:49:14"
     }
   },
-  "runs_since_hb": 103,
+  "runs_since_hb": 113,
   "last_heartbeat": 1797332432.780798
 }
