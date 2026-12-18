@@ -15,7 +15,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-18 04:35:05",
+      "last_check": "2026-12-18 04:41:05",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -45,7 +45,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-18 04:35:06",
+      "last_check": "2026-12-18 04:41:06",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -80,7 +80,7 @@
         1797554114.0898974
       ],
       "fail_streak": 0,
-      "last_check": "2026-12-18 04:35:07",
+      "last_check": "2026-12-18 04:41:07",
       "last_counts": {
         "pre-order": 1,
         "preorder": 12,
@@ -99,8 +99,8 @@
     "newegg_us": {
       "baseline": null,
       "alerts": [],
-      "fail_streak": 34720,
-      "last_check": "2026-12-18 04:35:17",
+      "fail_streak": 34726,
+      "last_check": "2026-12-18 04:41:17",
       "last_status": "erro"
     },
     "target_us": {
@@ -117,7 +117,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-18 04:35:18",
+      "last_check": "2026-12-18 04:41:18",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -145,24 +145,24 @@
         "25th anniversary": 0
       },
       "alerts": [
-        1796097643.034334
+        1797579681.487093
       ],
       "fail_streak": 0,
-      "last_check": "2026-12-18 04:35:19",
+      "last_check": "2026-12-18 04:41:19",
       "last_counts": {
-        "pre-order": 0,
-        "preorder": 0,
-        "x25": 0,
-        "series x25": 0,
-        "series x 25": 0,
+        "pre-order": 4,
+        "preorder": 228,
+        "x25": 76,
+        "series x25": 37,
+        "series x 25": 62,
         "x25 limited": 0,
-        "x25 special": 0,
+        "x25 special": 6,
         "sx 25th": 0,
         "25th anniversary": 0
       },
-      "last_status": "ok",
+      "last_status": "ALERTA",
       "baseline_at": "2026-11-23 11:49:13",
-      "last_trigger": "\"pre-order\" apareceu (6x, antes 0); \"preorder\" apareceu (233x, antes 0); \"x25\" apareceu (98x, antes 0); \"series x25\" apareceu (37x, antes 0); \"series x 25\" apareceu (56x, antes 0); \"x25 special\" apareceu (12x, antes 0)"
+      "last_trigger": "\"pre-order\" apareceu (4x, antes 0); \"preorder\" apareceu (228x, antes 0); \"x25\" apareceu (76x, antes 0); \"series x25\" apareceu (37x, antes 0); \"series x 25\" apareceu (62x, antes 0); \"x25 special\" apareceu (6x, antes 0)"
     },
     "xbox_br": {
       "baseline": {
@@ -180,7 +180,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-18 04:35:21",
+      "last_check": "2026-12-18 04:41:22",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -198,6 +198,6 @@
       "baseline_at": "2026-11-23 11:49:14"
     }
   },
-  "runs_since_hb": 1222,
+  "runs_since_hb": 1228,
   "last_heartbeat": 1797505251.2209277
 }
