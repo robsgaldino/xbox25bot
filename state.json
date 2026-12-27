@@ -15,7 +15,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-27 07:57:10",
+      "last_check": "2026-12-27 07:58:10",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -45,7 +45,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-27 07:57:12",
+      "last_check": "2026-12-27 07:58:11",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -80,7 +80,7 @@
         1798331992.3186467
       ],
       "fail_streak": 0,
-      "last_check": "2026-12-27 07:57:13",
+      "last_check": "2026-12-27 07:58:12",
       "last_counts": {
         "pre-order": 1,
         "preorder": 12,
@@ -99,8 +99,8 @@
     "newegg_us": {
       "baseline": null,
       "alerts": [],
-      "fail_streak": 47719,
-      "last_check": "2026-12-27 07:57:23",
+      "fail_streak": 47720,
+      "last_check": "2026-12-27 07:58:21",
       "last_status": "erro"
     },
     "target_us": {
@@ -117,7 +117,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-27 07:57:24",
+      "last_check": "2026-12-27 07:58:22",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -149,19 +149,19 @@
         1798369048.1704571
       ],
       "fail_streak": 0,
-      "last_check": "2026-12-27 07:57:26",
+      "last_check": "2026-12-27 07:58:24",
       "last_counts": {
         "pre-order": 0,
-        "preorder": 228,
-        "x25": 76,
-        "series x25": 37,
-        "series x 25": 62,
+        "preorder": 0,
+        "x25": 0,
+        "series x25": 0,
+        "series x 25": 0,
         "x25 limited": 0,
-        "x25 special": 6,
+        "x25 special": 0,
         "sx 25th": 0,
         "25th anniversary": 0
       },
-      "last_status": "ALERTA",
+      "last_status": "ok",
       "baseline_at": "2026-11-23 11:49:13",
       "last_trigger": "\"preorder\" apareceu (228x, antes 0); \"x25\" apareceu (76x, antes 0); \"series x25\" apareceu (37x, antes 0); \"series x 25\" apareceu (62x, antes 0); \"x25 special\" apareceu (6x, antes 0)"
     },
@@ -181,7 +181,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-27 07:57:29",
+      "last_check": "2026-12-27 07:58:25",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -199,6 +199,6 @@
       "baseline_at": "2026-11-23 11:49:14"
     }
   },
-  "runs_since_hb": 1424,
+  "runs_since_hb": 1425,
   "last_heartbeat": 1798282846.2886283
 }
