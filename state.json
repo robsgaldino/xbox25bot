@@ -10,12 +10,12 @@
         "x25 limited": 0,
         "x25 special": 0,
         "sx 25th": 0,
-        "25th anniversary": 26,
+        "25th anniversary": 0,
         "shop now": 0
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-29 13:43:12",
+      "last_check": "2026-12-29 14:03:25",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -29,7 +29,7 @@
         "shop now": 0
       },
       "last_status": "ok",
-      "baseline_at": "2026-11-23 11:48:59"
+      "baseline_at": "2026-12-29 13:54:25"
     },
     "xbox_us_consoles": {
       "baseline": {
@@ -41,11 +41,11 @@
         "x25 limited": 0,
         "x25 special": 0,
         "sx 25th": 0,
-        "25th anniversary": 6
+        "25th anniversary": 0
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-29 13:43:14",
+      "last_check": "2026-12-29 14:03:26",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -58,29 +58,23 @@
         "25th anniversary": 0
       },
       "last_status": "ok",
-      "baseline_at": "2026-11-23 11:49:00"
+      "baseline_at": "2026-12-29 13:54:26"
     },
     "msstore_us": {
       "baseline": {
         "pre-order": 1,
-        "preorder": 11,
-        "x25": 13,
-        "series x25": 3,
+        "preorder": 12,
+        "x25": 33,
+        "series x25": 11,
         "series x 25": 0,
-        "x25 limited": 0,
-        "x25 special": 0,
+        "x25 limited": 6,
+        "x25 special": 1,
         "sx 25th": 0,
         "25th anniversary": 0
       },
-      "alerts": [
-        1798504494.5244482,
-        1798504614.0722823,
-        1798504733.6883833,
-        1798504794.6816182,
-        1798504856.1478775
-      ],
+      "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-29 13:43:15",
+      "last_check": "2026-12-29 14:03:27",
       "last_counts": {
         "pre-order": 1,
         "preorder": 12,
@@ -92,15 +86,14 @@
         "sx 25th": 0,
         "25th anniversary": 0
       },
-      "last_status": "ALERTA",
-      "baseline_at": "2026-11-23 11:49:10",
-      "last_trigger": "\"x25\" saltou de 13x para 33x; \"series x25\" saltou de 3x para 11x; \"x25 limited\" apareceu (6x, antes 0); \"x25 special\" apareceu (1x, antes 0)"
+      "last_status": "ok",
+      "baseline_at": "2026-12-29 13:54:40"
     },
     "newegg_us": {
       "baseline": null,
       "alerts": [],
-      "fail_streak": 50870,
-      "last_check": "2026-12-29 13:43:25",
+      "fail_streak": 10,
+      "last_check": "2026-12-29 14:03:39",
       "last_status": "erro"
     },
     "target_us": {
@@ -117,7 +110,7 @@
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-29 13:43:26",
+      "last_check": "2026-12-29 14:03:40",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -130,7 +123,7 @@
         "25th anniversary": 0
       },
       "last_status": "ok",
-      "baseline_at": "2026-11-23 11:49:12"
+      "baseline_at": "2026-12-29 13:54:42"
     },
     "walmart_us": {
       "baseline": {
@@ -144,15 +137,9 @@
         "sx 25th": 0,
         "25th anniversary": 0
       },
-      "alerts": [
-        1798368986.4328275,
-        1798369048.1704571,
-        1798369303.6807475,
-        1798369364.8853867,
-        1798369483.450887
-      ],
+      "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-29 13:43:27",
+      "last_check": "2026-12-29 14:03:42",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -165,8 +152,7 @@
         "25th anniversary": 0
       },
       "last_status": "ok",
-      "baseline_at": "2026-11-23 11:49:13",
-      "last_trigger": "\"preorder\" apareceu (233x, antes 0); \"x25\" apareceu (91x, antes 0); \"series x25\" apareceu (37x, antes 0); \"series x 25\" apareceu (62x, antes 0); \"x25 special\" apareceu (11x, antes 0)"
+      "baseline_at": "2026-12-29 13:54:44"
     },
     "xbox_br": {
       "baseline": {
@@ -178,13 +164,13 @@
         "x25 limited": 0,
         "x25 special": 0,
         "sx 25th": 0,
-        "25th anniversary": 2,
+        "25th anniversary": 0,
         "pré-venda": 0,
-        "25 anos": 8
+        "25 anos": 0
       },
       "alerts": [],
       "fail_streak": 0,
-      "last_check": "2026-12-29 13:43:29",
+      "last_check": "2026-12-29 14:03:43",
       "last_counts": {
         "pre-order": 0,
         "preorder": 0,
@@ -199,9 +185,9 @@
         "25 anos": 0
       },
       "last_status": "ok",
-      "baseline_at": "2026-11-23 11:49:14"
+      "baseline_at": "2026-12-29 13:54:45"
     }
   },
-  "runs_since_hb": 340,
-  "last_heartbeat": 1798542034.8481479
+  "runs_since_hb": 9,
+  "last_heartbeat": 1798563286.545204
 }
